@@ -1,0 +1,177 @@
+{
+  "projects": [
+    {
+      "id": "seer",
+      "title": "SEER",
+      "kicker": "research/full-stack-application/embedded-systems",
+      "description": "SEER is a smart fishing assistant designed to help fishermen find better fishing spots instead of wasting hours searching manually. It uses a floating sensor device placed in the sea to collect real-time environmental data such as water temperature, water quality, turbidity, pH, TDS, wave and wind conditions, water pressure, and GPS location. SEER then analyzes this data and compares it with information about fish habitat preferences to identify areas where specific fish are more likely to be found. The system displays this information on a map, showing fishermen recommended fishing locations and the types of fish they are likely to catch. This allows fishermen to make decisions based on actual environmental data rather than relying only on experience or trial and error, helping them reduce search time, fuel consumption, and unsuccessful fishing trips.",
+      "tags": [
+        "Python",
+        "Machine Learning",
+        "Research",
+        "react",
+        "node",
+        "Sql",
+        "C++"
+      ],
+      "link": "https://github.com/Samenx/SEER",
+      "image": "https://i.ibb.co/ZRHqRKJ7/Screenshot-20260829-002201.png"
+    },
+    {
+      "id": "gharsa",
+      "title": "GHARSA",
+      "kicker": "community / web",
+      "description": "GHARSA is an e-commerce platform designed to connect customers with plant sellers and greenhouses in Jordan, making it easier to discover, compare, and purchase plants online. The platform focuses on providing information about different plants, including their suitable temperature and humidity ranges, care requirements, categories, and prices in Jordanian dinars. GHARSA aims to simplify the process of buying plants by bringing multiple plant options into one online marketplace, helping customers find plants that match their environment and needs while giving greenhouses and plant sellers a digital platform to showcase and sell their products.",
+      "tags": [
+        "Ecommerce",
+        "wordpress",
+        "UI",
+        "UX"
+      ],
+      "link": "https://live-greenwow.pantheonsite.io/",
+      "image": "https://dev-greenwow.pantheonsite.io/wp-content/uploads/elementor/thumbs/Gemini_Generated_Image_ns8ygqns8ygqns8y-scaled-rshyscdjqo63s5yvxpti0msm9fno8tkkfivyfg797s.png",
+      "retroButtonEnabled": true,
+      "retroButtonLabel": "Visit",
+      "retroButtonLink": "https://live-greenwow.pantheonsite.io/"
+    },
+    {
+      "id": "os",
+      "title": "Operating System Development Aenix-Os",
+      "kicker": "systems / low-level",
+      "description": "Aenix-OS is a custom operating system project developed from scratch to explore the fundamental concepts of operating systems and low-level computer architecture. It involves building the core software responsible for booting the computer, managing hardware and memory, handling CPU operations, and providing the basic environment required for programs to run.",
+      "tags": [
+        "C",
+        "Assembly",
+        "Systems"
+      ],
+      "link": "https://github.com/Samenx/aenix-os",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSBBWdffvtWwj1caFgXen3glbXE9ZE225zsbMeLH5aRMQ&s=10"
+    },
+    {
+      "id": "lfs",
+      "title": "Linux From Scratch",
+      "kicker": "systems / learning",
+      "description": "Linux From Scratch (LFS) is a project that teaches how to build a complete Linux-based operating system from the ground up. Instead of installing a prebuilt distribution, you manually compile and configure the system’s essential components, including the compiler, libraries, core utilities, and Linux kernel. This provides a deeper understanding of how Linux works internally, how its components interact, and how an operating system is assembled and configured.",
+      "tags": [
+        "Linux",
+        "Bash",
+        "Toolchains",
+        "package-manager"
+      ],
+      "link": "https://www.linuxfromscratch.org/",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRVO3M4VAyJN77Pn53-VwWi4eC3Z3fGtohTA_9heKUNvQ&s"
+    },
+    {
+      "id": "mentora",
+      "title": "Mentora",
+      "kicker": "education / full-stack",
+      "description": "Mentora is a full-stack web application for managing and selling online courses. It brings course, user, and purchasing workflows into one system, with Create, Read, Update, and Delete functionality for each of the application's main entities.",
+      "tags": [
+        "UI",
+        "UX",
+        "HTML",
+        "PHP",
+        "JS",
+        "CSS",
+        "SQL",
+        "Full-Stack-Application"
+      ],
+      "link": "https://github.com/Samenx/Mentora",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ3lffHze4OWvZPi7um7ebsbjcC3YUQKEnAEeKurvtPRw&s"
+    }
+  ],
+  "achievements": [
+    {
+      "id": "blue-horizons",
+      "year": "2026",
+      "title": "3rd Place — HTU Blue Horizons Hackathon",
+      "description": "Led the development of SEER, a marine fishing support system combining environmental sensor data, GPS, and software analytics to help fishermen identify potential fishing areas and reduce wasted time and resources. The project qualified for the Blue Horizons Exhibition in Aqaba.",
+      "image": "https://i.ibb.co/LLCzB5k/1.jpg"
+    },
+    {
+      "id": "ecommerce",
+      "year": "2026",
+      "title": "2nd Place — E-Commerce Website Competition",
+      "description": "GHARSA — Plant E-Commerce Platform: Developed a plant e-commerce website designed for the Jordanian market. Customers can browse and purchase plants while viewing suitable temperature and humidity conditions, combining online shopping with practical plant-care guidance.",
+      "image": "https://i.ibb.co/x8Bjk7VB/2.jpg"
+    },
+    {
+      "id": "jcpc",
+      "year": "2024",
+      "title": "JCPC — Jordan Collegiate Programming Contest",
+      "description": "Participated as part of a team in a competitive programming environment focused on algorithmic problem solving.",
+      "image": "https://i.ibb.co/vvj5SbkV/Whats-App-Image-2026-08-29-at-14-47-27.jpg"
+    },
+    {
+      "id": "problems",
+      "year": "200+",
+      "title": "Competitive Programming",
+      "description": "Solved more than 200 problems across competitive programming platforms. Highest Codeforces rating: 1009.",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQNkld4zT7iFdRe_90DHYzvYKgToU4rGlCOr_tEN9LRPw&s=10"
+    }
+  ],
+  "gallery": [],
+  "aboutImage": "https://i.ibb.co/9HJ41QX2/3.jpg",
+  "about": {
+    "title": "Ahmad Omar\nAbu Elsamen.",
+    "intro": "Business Development Intern at AZM Technology and Computer Science student at Al Hussein Technical University, based in Amman, Jordan. I research markets, talk with clients about what they need, and present technical solutions. I also build software, so I understand what I am presenting.\n\nThis machine is a small tour through the work, tools, and questions I keep returning to. It is intentionally old-fashioned. The engineering is not.",
+    "details": {
+      "location": "Amman, Jordan",
+      "role": "Business Development Intern / CS student",
+      "status": "Open to good problems",
+      "uptime": "Curiosity: continuous"
+    }
+  },
+  "sections": [
+    {
+      "id": "02861f11-76c3-4cab-90a0-1eb99a4da249",
+      "app": "about",
+      "title": "In Depth",
+      "description": "About Me\n\nI am Ahmad Omar Abu Elsamen, a fourth-year Computer Science student at Al Hussein Technical University (HTU) and a Business Development Intern at AZM Technology, based in Amman, Jordan. I am passionate about software development, computer systems, business development, and building practical solutions that solve real problems. Throughout my university journey, I have focused not only on learning programming concepts but also on applying them through projects, competitions, hackathons, and hands-on technical work. I enjoy understanding how things work at a deeper level, from software and databases to operating systems, networks, and hardware.\n\nSince October 2026, I have been working at AZM Technology as a Business Development Intern. I research target markets, competitors, and industry trends, engage prospective clients, lead initial discovery discussions, and present technical solutions through demonstrations. I use Zoho CRM to manage prospects, track leads, and support follow-ups, and I turn market research and customer feedback into suggestions for improving products. My computer science background helps me translate what a product can do into value for the customer.\n\nMy technical background covers several areas of computer science. I have experience with C, Java, JavaScript, Python, MATLAB, SQL, and Assembly, along with web technologies such as HTML, CSS, React, and Node.js. I have worked with relational databases and SQL, and I am comfortable working in Linux environments and using Bash. I also have experience with networking and cybersecurity concepts, including TCP/IP and Wireshark. In embedded systems, I have worked with Arduino and ESP32 boards, sensors, communication modules, and hardware-software integration. I am particularly interested in understanding systems from the lower level and have explored areas such as operating systems, Linux, and Linux From Scratch.\n\nI also enjoy competitive programming because it has strengthened the way I approach problems. I have solved more than 200 problems across competitive programming platforms, with a highest Codeforces rating of 1009, which has helped me improve my algorithmic thinking, problem-solving skills, and ability to work under time constraints. Competitive programming taught me to break complicated problems into smaller parts, identify patterns, and develop efficient solutions rather than simply looking for something that works.\n\nA major part of my university experience has been turning ideas into complete projects. One of my most important projects is SEER, a smart fishing solution that I developed around the idea of helping fishermen make better decisions about where to fish. SEER uses environmental and location data such as temperature, water conditions, pressure, waves, wind, and GPS information to help identify areas that may be suitable for specific fish. The project combines embedded hardware, sensors, data processing, databases, and a user interface into one system. SEER was developed as part of the Blue Horizons Hackathon at HTU, where it achieved third place and qualified for exhibition in Aqaba.\n\nAnother project I have worked on is GHARSA, an e-commerce platform focused on selling plants in Jordan. The project combines e-commerce with useful information about plants, including environmental requirements such as temperature and humidity. I worked on the website, product and category structure, design, custom code, pricing in Jordanian dinars, payment methods, and additional features such as a chatbot. GHARSA was also entered into an e-commerce website competition, where the project achieved second place. This project gave me experience beyond programming because I had to think about the customer, the market, the business model, the user experience, and how a technical product could actually operate as a business.\n\nI have also participated in technical and academic activities that helped me develop both my technical and teamwork skills. I worked as a Junior Database Developer for an HTU team in the Crown Prince Competition for Best Government Application in 2024. I also volunteered with Jordan Young Scientist (JoYS), supporting event operations, participant organization, and on-site activities, and I am a member of the HTU Chess Club. I have worked on projects involving databases, cybersecurity, embedded systems, web development, and software engineering. These experiences taught me how to work with others, communicate technical ideas, manage project requirements, and turn an initial idea into something that can actually be demonstrated and evaluated.\n\nBeyond individual technologies, I am interested in understanding the complete process of building technology. I enjoy moving from identifying a problem, to designing a solution, choosing the appropriate technologies, developing the system, testing it, and finally thinking about how people would actually use it. This is one reason I have become increasingly interested in the connection between technology and business. I do not want to focus only on writing code; I want to understand why a product should exist, who needs it, how it creates value, and how it can become a sustainable business.\n\nMy long-term goal is to become a strong software and systems professional while developing the business skills needed to build my own companies and startups. I want to gain experience in both technical and business environments, particularly in situations where I can interact with people, understand real problems, and turn those problems into practical solutions. I believe that being able to understand both the technology and the business behind a product will allow me to build better solutions and eventually create products of my own.\n\nAt this stage of my career, I am focused on continuing to improve in both business development and software development, gaining real-world experience, working on challenging projects, and learning from people with different technical and business backgrounds. I am especially interested in opportunities involving business development, client discovery, technical sales, software development, systems, backend development, databases, embedded systems, and problem-solving. I see every project and experience as an opportunity to learn something new, improve the way I work, and move closer to my goal of becoming someone who can take an idea from a problem all the way to a working product.\n",
+      "image": "",
+      "button": {
+        "label": "",
+        "link": ""
+      }
+    }
+  ],
+  "apps": [],
+  "experience": [
+    {
+      "id": "azm",
+      "kind": "work",
+      "title": "Business Development Intern",
+      "org": "AZM Technology",
+      "place": "",
+      "period": "Oct. 2026 – Present",
+      "description": "Researched target markets, potential clients, competitors, and industry trends to identify business opportunities and support growth.\nEngaged prospective clients, led initial discovery discussions, and identified customer needs and business challenges.\nPresented product capabilities and innovative technical solutions through client discussions and demonstrations.\nManaged prospect information, tracked leads, and supported follow-ups and sales activities using Zoho CRM.\nReviewed products and user experience, translating market research and customer feedback into improvement suggestions."
+    },
+    {
+      "id": "htu",
+      "kind": "education",
+      "title": "B.Sc. in Computer Science",
+      "org": "Al Hussein Technical University (HTU)",
+      "place": "Amman, Jordan",
+      "period": "Oct. 2023 – Present",
+      "description": ""
+    },
+    {
+      "id": "joys",
+      "kind": "volunteering",
+      "title": "Volunteer",
+      "org": "Jordan Young Scientist (JoYS)",
+      "place": "",
+      "period": "",
+      "description": "Supported event operations, participant organization, and on-site activities."
+    },
+    {
+      "id": "chess-club",
+      "kind": "volunteering",
+      "title": "Member",
+      "org": "HTU Chess Club",
+      "place": "",
+      "period": "",
+      "description": ""
+    }
+  ]
+}

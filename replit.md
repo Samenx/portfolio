@@ -1,45 +1,22 @@
-# [Project name]
+# SAMEN-PC Portfolio
 
-_Replace the heading above with the project's name, and this line with one sentence describing what this app does for users._
+A Windows XP desktop that works as a portfolio. See `README.md` for the layout,
+deployment and content editing.
 
-## Run & Operate
+## Run and check
 
-- `pnpm --filter @workspace/api-server run dev` — run the API server (port 5000)
-- `pnpm run typecheck` — full typecheck across all packages
-- `pnpm run build` — typecheck + build all packages
-- `pnpm --filter @workspace/api-spec run codegen` — regenerate API hooks and Zod schemas from the OpenAPI spec
-- `pnpm --filter @workspace/db run push` — push DB schema changes (dev only)
-- Required env: `DATABASE_URL` — Postgres connection string
+- `pnpm dev`: site, API and database together
+- `pnpm test`, `pnpm run typecheck`, `pnpm run build`
 
 ## Stack
 
-- pnpm workspaces, Node.js 24, TypeScript 5.9
-- API: Express 5
-- DB: PostgreSQL + Drizzle ORM
-- Validation: Zod (`zod/v4`), `drizzle-zod`
-- API codegen: Orval (from OpenAPI spec)
-- Build: esbuild (CJS bundle)
-
-## Where things live
-
-_Populate as you build — short repo map plus pointers to the source-of-truth file for DB schema, API contracts, theme files, etc._
-
-## Architecture decisions
-
-_Populate as you build — non-obvious choices a reader couldn't infer from the code (3-5 bullets)._
-
-## Product
-
-_Describe the high-level user-facing capabilities of this app once they exist._
-
-## User preferences
-
-_Populate as you build — explicit user instructions worth remembering across sessions._
+- pnpm workspaces, Node.js, TypeScript
+- Vite and React 19 with plain CSS
+- One fetch-style API handler in `server/`, mounted by Vite, Express, Vercel and Netlify
+- Postgres through `pg`, or embedded PGlite when `DATABASE_URL` is not set
 
 ## Gotchas
 
-_Populate as you build — sharp edges, "always run X before Y" rules._
-
-## Pointers
-
-- See the `pnpm-workspace` skill for workspace structure, TypeScript setup, and package details
+- Icons are built in on purpose. Linking to icon sites is what broke them before.
+- In production, admin sign-in needs both `ADMIN_PASSWORD` and `ADMIN_SESSION_SECRET`.
+- Vercel refuses request bodies over 4.5 MB, so uploads are limited to 3 MB.

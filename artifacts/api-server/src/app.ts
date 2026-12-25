@@ -1,8 +1,7 @@
 import express, { type Express } from "express";
-import cors from "cors";
 import pinoHttp from "pino-http";
 import path from "node:path";
-import router from "./routes";
+import { nodeHandler } from "../../../server/node.mjs";
 import { logger } from "./lib/logger";
 
 const app: Express = express();
@@ -26,11 +25,8 @@ app.use(
     },
   }),
 );
-app.use(cors());
-app.use(express.json({ limit: "8mb" }));
-app.use(express.urlencoded({ extended: true }));
 
-app.use("/api", router);
+app.use("/api", nodeHandler);
 
 // In production, the API also serves the Vite build. Keeping the site and API
 // on one origin means the admin session cookie and /api requests work without

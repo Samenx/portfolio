@@ -1,25 +1,66 @@
 # SAMEN-PC Portfolio
 
-## Live content admin setup
+The portfolio of Ahmad Omar Abu Elsamen, built as a working Windows XP desktop.
+In a hurry? Choose **Recruiter** on the sign-in screen, or add `#professional` to
+the address, for everything on one plain page.
 
-The Content Admin saves the portfolio's live data to `artifacts/api-server/data/portfolio-content.json`; no database or hosting account is required. Configure the API using [`artifacts/api-server/.env.example`](artifacts/api-server/.env.example), then run it alongside the portfolio and route `/api/*` to it.
+## Run it
 
-The portfolio reads `GET /api/portfolio` publicly; the default admin password is `2005` (override `ADMIN_PASSWORD` before public deployment). Uploaded images are stored in the JSON file as data URLs, so keep image uploads reasonably small.
+```bash
+pnpm install
+pnpm dev         # site, API and database together
+pnpm test        # API tests
+pnpm typecheck
+pnpm build
+```
 
-## Vercel deployment
+Nothing else needs installing. Without a `DATABASE_URL`, the site runs an embedded
+Postgres and keeps its data in `./.data`.
 
-Vercel builds the frontend using the settings in [`vercel.json`](vercel.json) and
-serves the existing API through the functions in [`api`](api). Before deploying,
-add these environment variables in **Vercel Project Settings →
-Environment Variables** for the Production environment:
+## Where things live
 
-- `ADMIN_PASSWORD` — the administrator password.
-- `ADMIN_SESSION_SECRET` — a random secret of at least 32 characters.
-- `GITHUB_REPOSITORY` — the repository in `owner/repository` form.
-- `GITHUB_TOKEN` — a GitHub fine-grained personal access token with **Contents:
-  Read and write** permission for this repository.
+| Path | What it is |
+| --- | --- |
+| `artifacts/samen-pc-portfolio/src/shell` | Boot, sign-in, desktop, windows, taskbar, Start menu |
+| `artifacts/samen-pc-portfolio/src/apps` | One component per program |
+| `artifacts/samen-pc-portfolio/src/os` | Window manager, file system, settings, sounds, API client |
+| `artifacts/samen-pc-portfolio/src/ui/icons.tsx` | Every icon, drawn as SVG |
+| `server/` | The whole API: `handler.mjs` (routes), `db.mjs` (tables), `content.mjs` |
+| `api/`, `netlify/`, `artifacts/api-server` | Thin entry points that mount `server/` on each host |
+| `content/portfolio-content.json` | The content a new database starts with |
 
-The content API writes changes to `content/portfolio-content.json` in the GitHub
-repository, so the GitHub token is required when saving content from the admin
-panel. The `.github/workflows/deploy.yml` workflow is only for GitHub Pages and
-is not used by Vercel.
+To add a program: describe it in `src/os/apps.ts`, then map its component in
+`src/apps/index.tsx`.
+
+## Edit the content
+
+Open **Computer Management** (Start, All Programs, System Tools, or type
+`samen-admin` in the Command Prompt) and sign in. You can edit the profile, CV,
+experience, projects, achievements, skills, pictures and extra programs, read messages, reply
+to the guestbook, and approve paintings.
+
+On your own computer the password is `2005`. In production there is no default:
+sign-in stays closed until both admin variables below are set.
+
+## Deploy on Vercel
+
+Set these under **Project Settings, Environment Variables**:
+
+| Variable | Needed for |
+| --- | --- |
+| `DATABASE_URL` | Guestbook, messages, high scores, paintings, visitor counter and content. Any Postgres works; Vercel's Storage tab can create one. |
+| `ADMIN_PASSWORD` | Signing in to Computer Management |
+| `ADMIN_SESSION_SECRET` | Signing the session cookie. Use at least 32 random characters. |
+| `GITHUB_REPOSITORY`, `GITHUB_TOKEN` | Optional. Saves content to this repository when there is no database, and supplies the latest saved content the first time a database is used. |
+
+The tables are created on the first request. With no database the site still works:
+content loads from GitHub or the built-in copy, guestbook notes stay in the
+visitor's browser, and the contact form offers their own mail program.
+
+`render.yaml` and `netlify.toml` hold the same setup for Render and Netlify. The
+GitHub Pages workflow publishes the site only, with no server.
+
+## Links worth sharing
+
+Add `#open=` and a name to open something directly: `#open=seer`, `#open=cv`,
+`#open=experience`, `#open=achievements`, `#open=guestbook`.
